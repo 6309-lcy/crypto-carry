@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+/paper/
+/private/
+*.aux
+*.log
+*.out
+*.synctex.gz
